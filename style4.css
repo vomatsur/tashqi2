@@ -1,0 +1,46 @@
+.qq div{
+    width: 300px;
+    height: 400px;
+    border: 3px solid royalblue;
+    border-radius: 20px;
+}
+
+.qq img{
+ width: 250px;
+ height: 300px;
+ margin-left: 25px;
+ margin-top: 10px;
+ border-radius: 10px;
+}
+
+.qq h3{
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ font-size: 20px;
+ margin-left: 25px;
+ color: royalblue;
+}
+
+
+.qq{
+ width: 100%;
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 20px;
+}
+
+h1{
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ font-size: 40px;
+margin-left: 1300px;
+}
+
+button{
+ width: 100px;
+ height: 40px;
+ background-color: royalblue;
+ color: white;
+ border-radius: 20px;
+ border: none;
+}
